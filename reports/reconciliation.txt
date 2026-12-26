@@ -1,0 +1,4 @@
+source rows: 217
+clean: 196
+rejected: 9
+duplicates removed: 12

@@ -1,0 +1,10 @@
+student_id,full_name,date_of_birth,phone,course_code,source,reason
+S0183,Brian Kiprop,31/02/2002,+254772017516,STA,students.csv,invalid date
+S0083,Amina Wanjiku,05/09/2003,+254792291118,XXX,students.csv,unknown course
+S0114,Grace Kiprop,09 May 2001,+254796646785,XXX,students.csv,unknown course
+S0126,Grace Kiprop,31/02/2002,+254708770247,STA,students.csv,invalid date
+S0021,Esther Otieno,16 Aug 2002,+254771016525,XXX,students.csv,unknown course
+S0019,Amina Wanjiku,2002-10-07,+254712201654,XXX,students.csv,unknown course
+S0028,Hassan Mutua,31/02/2002,,STA,students.csv,invalid date
+S0176,David Chebet,31/02/2002,+254747287718,STA,students.csv,invalid date
+S0110,Felix Chebet,31/02/2002,+254736023439,IT,students.csv,invalid date
