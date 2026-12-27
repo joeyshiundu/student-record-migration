@@ -1,0 +1,19 @@
+version: 2
+models:
+  - name: dim_courses
+    columns:
+      - name: course_code
+        data_tests: [unique, not_null]
+  - name: dim_students
+    columns:
+      - name: student_id
+        data_tests: [unique, not_null]
+      - name: date_of_birth
+        data_tests: [not_null]
+      - name: course_code
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_courses')
+                field: course_code

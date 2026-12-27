@@ -1,0 +1,6 @@
+name: student_records
+version: "1.0"
+profile: student_records
+models:
+  student_records:
+    +materialized: table

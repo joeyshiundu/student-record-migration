@@ -1,0 +1,12 @@
+student_records:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: postgres
+      password: "{{ env_var('PGPASSWORD') }}"
+      dbname: student_records
+      schema: analytics
+      threads: 1
